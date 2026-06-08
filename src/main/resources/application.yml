@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: linux-integration-agent
+
+server:
+  port: ${SERVER_PORT:8080}
+
+agent:
+  command-timeout-ms: ${AGENT_COMMAND_TIMEOUT_MS:2000}
+  http-timeout-ms: ${AGENT_HTTP_TIMEOUT_MS:3000}
